@@ -6,9 +6,9 @@ An end-to-end analysis of a Brazilian online marketplace, from raw CSV files to 
 
 ## Dashboard
 
-![Dashboard overview](images/dashboard_overview.png)
+![Dashboard overview](dashboard_overview.png.png)
 
-![Dashboard filtered by state](images/dashboard_filtered.png)
+![Dashboard filtered by state](dashboard_filtered.png.png)
 
 ## Business question
 
@@ -90,22 +90,21 @@ Five tables were used: customers, orders, order items, products and category tra
 
 ```
 ecommerce-sales-analytics/
-├── sql/
-│   └── 01_Analysis.sql        (all queries, with comments)
-├── powerbi/
-│   └── ecommerce_dashboard.pbix
-├── images/                    (dashboard screenshots)
-├── Data/
-│   └── processed/             (sales_clean.csv, rfm_segments.csv)
+├── 01_Analysis.sql          (all queries, with comments)
+├── ecommerce_dashboard.pbix (Power BI dashboard)
+├── sales_clean.csv          (cleaned sales data)
+├── rfm_segments.csv         (RFM customer segments)
+├── dashboard_overview.png.png
+├── dashboard_filtered.png.png
 └── README.md
 ```
 
 ## How to reproduce
 
 1. Download the dataset from Kaggle and create a PostgreSQL database called `olist`.
-2. Run `sql/01_Analysis.sql` section by section (create tables, import the CSV files with Header on, then run the checks and views).
+2. Run `01_Analysis.sql` section by section (create tables, import the CSV files with Header on, then run the checks and views).
 3. Export `sales_clean` and `rfm_segments` as CSV files, or use the ones in `Data/processed`.
-4. Open `powerbi/ecommerce_dashboard.pbix` in Power BI Desktop and refresh the data source paths if asked.
+4. Open `ecommerce_dashboard.pbix` in Power BI Desktop and refresh the data source paths if asked.
 
 ## Author
 
